@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "npm",
+  "target_expansion_note": "10 core seeds + 15 provisional Ethereum/Web3 additions (25 total). Provisional entries remain pending formal team approval.",
+  "packages": [
+    {
+      "name": "ethers",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "web3_sdk",
+      "approval_status": "core",
+      "notes": "Core Ethereum library"
+    },
+    {
+      "name": "web3",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "web3_sdk",
+      "approval_status": "core",
+      "notes": "Ethereum JavaScript API"
+    },
+    {
+      "name": "viem",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "web3_sdk",
+      "approval_status": "core",
+      "notes": "TypeScript Ethereum interface"
+    },
+    {
+      "name": "wagmi",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "web3_react",
+      "approval_status": "core",
+      "notes": "React hooks for Ethereum"
+    },
+    {
+      "name": "hardhat",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "developer_tooling",
+      "approval_status": "core",
+      "notes": "Ethereum development environment"
+    },
+    {
+      "name": "@openzeppelin/contracts",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "smart_contracts",
+      "approval_status": "core",
+      "notes": "Standard smart contract library"
+    },
+    {
+      "name": "@noble/hashes",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "core",
+      "notes": "Audited zero-dependency cryptographic hashes"
+    },
+    {
+      "name": "@noble/curves",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "core",
+      "notes": "Audited elliptic curve cryptography"
+    },
+    {
+      "name": "@scure/bip39",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "core",
+      "notes": "BIP39 mnemonic implementation"
+    },
+    {
+      "name": "@scure/base",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "core",
+      "notes": "Base encodings (bech32, base58, etc.)"
+    },
+    {
+      "name": "@safe-global/protocol-kit",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "account_abstraction",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Safe smart account protocol SDK"
+    },
+    {
+      "name": "@walletconnect/ethereum-provider",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "wallet_connectivity",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "WalletConnect v2 Ethereum provider"
+    },
+    {
+      "name": "@tanstack/react-query",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "web3_react",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Async state dependency required by wagmi"
+    },
+    {
+      "name": "abitype",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "abi_typing",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "TypeScript utilities for Ethereum ABIs"
+    },
+    {
+      "name": "ox",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "ethereum_primitives",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Lightweight Ethereum standard primitives"
+    },
+    {
+      "name": "solc",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "smart_contracts",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Solidity compiler JS bindings"
+    },
+    {
+      "name": "typechain",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "developer_tooling",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "TypeScript bindings generator for smart contracts"
+    },
+    {
+      "name": "@ethersproject/providers",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "web3_sdk",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Legacy ethers v5 provider package still widely depended upon"
+    },
+    {
+      "name": "@ensdomains/ensjs",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "naming_infrastructure",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Ethereum Name Service SDK"
+    },
+    {
+      "name": "siwe",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "identity_auth",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Sign-In with Ethereum (EIP-4361)"
+    },
+    {
+      "name": "@rainbow-me/rainbowkit",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "wallet_connectivity",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Wallet connection UI kit built on wagmi/viem"
+    },
+    {
+      "name": "@nomicfoundation/hardhat-ethers",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "developer_tooling",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Official Hardhat plugin integrating ethers"
+    },
+    {
+      "name": "merkletreejs",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Merkle tree verification for airdrops and proofs"
+    },
+    {
+      "name": "micro-eth-signer",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Audited minimal Ethereum transaction signer"
+    },
+    {
+      "name": "ethereum-cryptography",
+      "ecosystem": "npm",
+      "requested_version": "latest",
+      "category": "cryptography",
+      "approval_status": "provisional_pending_team_approval",
+      "notes": "Pure JS cryptographic primitives for Ethereum"
+    }
+  ]
+}

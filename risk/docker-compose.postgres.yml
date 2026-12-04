@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: stratum-risk-postgres
+    environment:
+      POSTGRES_USER: stratum
+      POSTGRES_PASSWORD: stratum
+      POSTGRES_DB: stratum_risk
+    ports:
+      - "${STRATUM_POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - stratum_risk_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stratum -d stratum_risk"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  stratum_risk_pgdata:

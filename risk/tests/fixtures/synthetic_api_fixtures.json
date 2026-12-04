@@ -1,0 +1,175 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "description": "Synthetic offline fixtures for STRATUM Dependency Mapper unit tests."
+  },
+  "npm_packuments": {
+    "viem": {
+      "name": "viem",
+      "dist-tags": {"latest": "2.21.0"}
+    },
+    "@noble/hashes": {
+      "name": "@noble/hashes",
+      "dist-tags": {"latest": "1.4.0"}
+    },
+    "@scure/base": {
+      "name": "@scure/base",
+      "dist-tags": {"latest": "1.1.7"}
+    },
+    "zero-deps-pkg": {
+      "name": "zero-deps-pkg",
+      "dist-tags": {"latest": "1.0.0"}
+    }
+  },
+  "deps_dev_packages": {
+    "viem": {
+      "packageKey": {"system": "NPM", "name": "viem"},
+      "versions": [
+        {"versionKey": {"system": "NPM", "name": "viem", "version": "2.20.9"}, "isDefault": true},
+        {"versionKey": {"system": "NPM", "name": "viem", "version": "2.21.0"}, "isDefault": false}
+      ]
+    },
+    "@noble/hashes": {
+      "packageKey": {"system": "NPM", "name": "@noble/hashes"},
+      "versions": [
+        {"versionKey": {"system": "NPM", "name": "@noble/hashes", "version": "1.4.0"}, "isDefault": true}
+      ]
+    },
+    "@scure/base": {
+      "packageKey": {"system": "NPM", "name": "@scure/base"},
+      "versions": [
+        {"versionKey": {"system": "NPM", "name": "@scure/base", "version": "1.1.7"}, "isDefault": true}
+      ]
+    },
+    "zero-deps-pkg": {
+      "packageKey": {"system": "NPM", "name": "zero-deps-pkg"},
+      "versions": [
+        {"versionKey": {"system": "NPM", "name": "zero-deps-pkg", "version": "1.0.0"}, "isDefault": true}
+      ]
+    }
+  },
+  "deps_dev_graphs": {
+    "viem@2.21.0": {
+      "nodes": [
+        {"versionKey": {"system": "NPM", "name": "viem", "version": "2.21.0"}, "bundled": false, "relation": "SELF", "errors": []},
+        {"versionKey": {"system": "NPM", "name": "@noble/hashes", "version": "1.4.0"}, "bundled": false, "relation": "DIRECT", "errors": []},
+        {"versionKey": {"system": "NPM", "name": "@scure/base", "version": "1.1.7"}, "bundled": false, "relation": "INDIRECT", "errors": []},
+        {"versionKey": {"system": "NPM", "name": "no-gh-pkg", "version": "0.5.0"}, "bundled": false, "relation": "DIRECT", "errors": ["partial metadata"]}
+      ],
+      "edges": [
+        {"fromNode": 0, "toNode": 1, "requirement": "^1.4.0"},
+        {"fromNode": 1, "toNode": 2, "requirement": "~1.1.6"},
+        {"fromNode": 0, "toNode": 3, "requirement": "0.5.0"},
+        {"fromNode": 0, "toNode": 99, "requirement": "^9.9.9"}
+      ],
+      "error": "incomplete resolution in fixture"
+    },
+    "@noble/hashes@1.4.0": {
+      "nodes": [
+        {"versionKey": {"system": "NPM", "name": "@noble/hashes", "version": "1.4.0"}, "bundled": false, "relation": "SELF", "errors": []},
+        {"versionKey": {"system": "NPM", "name": "@scure/base", "version": "1.1.7"}, "bundled": false, "relation": "DIRECT", "errors": []}
+      ],
+      "edges": [
+        {"fromNode": 0, "toNode": 1, "requirement": "1.1.7"}
+      ],
+      "error": ""
+    },
+    "@scure/base@1.1.7": {
+      "nodes": [
+        {"versionKey": {"system": "NPM", "name": "@scure/base", "version": "1.1.7"}, "bundled": false, "relation": "SELF", "errors": []}
+      ],
+      "edges": [],
+      "error": ""
+    },
+    "zero-deps-pkg@1.0.0": {
+      "nodes": [
+        {"versionKey": {"system": "NPM", "name": "zero-deps-pkg", "version": "1.0.0"}, "bundled": false, "relation": "SELF", "errors": []}
+      ],
+      "edges": [],
+      "error": ""
+    }
+  },
+  "deps_dev_versions": {
+    "viem@2.21.0": {
+      "versionKey": {"system": "NPM", "name": "viem", "version": "2.21.0"},
+      "publishedAt": "2024-09-01T12:00:00Z",
+      "isDefault": false,
+      "isDeprecated": false,
+      "deprecatedReason": "",
+      "licenses": ["MIT"],
+      "advisoryKeys": [],
+      "relatedProjects": [
+        {"projectKey": {"id": "github.com/wevm/viem"}, "relationType": "SOURCE_REPO"}
+      ],
+      "links": []
+    },
+    "@noble/hashes@1.4.0": {
+      "versionKey": {"system": "NPM", "name": "@noble/hashes", "version": "1.4.0"},
+      "publishedAt": "2024-03-01T00:00:00Z",
+      "isDefault": true,
+      "isDeprecated": false,
+      "deprecatedReason": "",
+      "licenses": ["MIT"],
+      "advisoryKeys": [],
+      "relatedProjects": [
+        {"projectKey": {"id": "github.com/paulmillr/noble-hashes"}, "relationType": "SOURCE_REPO"}
+      ],
+      "links": []
+    },
+    "@scure/base@1.1.7": {
+      "versionKey": {"system": "NPM", "name": "@scure/base", "version": "1.1.7"},
+      "publishedAt": "2024-04-01T00:00:00Z",
+      "isDefault": true,
+      "isDeprecated": false,
+      "deprecatedReason": "",
+      "licenses": ["MIT"],
+      "advisoryKeys": [],
+      "relatedProjects": [],
+      "links": []
+    },
+    "no-gh-pkg@0.5.0": {
+      "versionKey": {"system": "NPM", "name": "no-gh-pkg", "version": "0.5.0"},
+      "publishedAt": "2024-02-01T00:00:00Z",
+      "isDefault": true,
+      "isDeprecated": false,
+      "licenses": ["Apache-2.0"],
+      "advisoryKeys": [],
+      "relatedProjects": [],
+      "links": [{"label": "SOURCE_REPO", "url": "https://gitlab.com/example/no-gh-pkg.git"}]
+    }
+  },
+  "npm_versions": {
+    "viem@2.21.0": {
+      "name": "viem",
+      "version": "2.21.0",
+      "description": "TypeScript interface for Ethereum",
+      "homepage": "https://viem.sh",
+      "maintainers": [{"name": "tmm"}, {"name": "jxom"}],
+      "repository": {"type": "git", "url": "git+https://github.com/wevm/viem.git", "directory": "src"}
+    },
+    "@noble/hashes@1.4.0": {
+      "name": "@noble/hashes",
+      "version": "1.4.0",
+      "description": "Audited zero-dep cryptographic hashes",
+      "maintainers": [{"name": "paulmillr"}],
+      "repository": {"type": "git", "url": "git+https://github.com/paulmillr/noble-hashes.git"}
+    },
+    "@scure/base@1.1.7": {
+      "name": "@scure/base",
+      "version": "1.1.7",
+      "description": "Base encodings",
+      "maintainers": [{"name": "paulmillr"}],
+      "repository": "git@github.com:paulmillr/scure-base.git"
+    },
+    "no-gh-pkg@0.5.0": {
+      "name": "no-gh-pkg",
+      "version": "0.5.0",
+      "repository": {"type": "git", "url": "https://gitlab.com/example/no-gh-pkg.git"}
+    }
+  },
+  "deps_dev_dependents": {
+    "viem@2.21.0": {"dependentCount": 250, "directDependentCount": 90, "indirectDependentCount": 160},
+    "@noble/hashes@1.4.0": {"dependentCount": 500, "directDependentCount": 150, "indirectDependentCount": 350},
+    "zero-deps-pkg@1.0.0": {"dependentCount": 0, "directDependentCount": 0, "indirectDependentCount": 0}
+  }
+}
